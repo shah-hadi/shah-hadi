@@ -66,15 +66,26 @@ An advanced Discord operations platform with an interactive server-configuration
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### Rectrict
+### TrustLens
 
-A keyboard-friendly temporary-email workspace with inbox management, QR sharing, and a focused dark interface.
+Privacy-conscious threat triage for suspicious links, messages, and files with explainable risk scoring, transient SHA-256 checks, optional VirusTotal reputation lookups, and a WebMCP surface.
 
-**Stack:** JavaScript · Responsive UI · Email tooling
+**Stack:** React 19 · TypeScript · Vite · Supabase · WebMCP
 
-[Live demo](https://rectrictus.netlify.app)
+[Live demo](https://trustlens-check.netlify.app) · [Repository](https://github.com/shah-hadi/trustlens)
+
+</td>
+<td width="50%" valign="top">
+
+### Fleemail Web
+
+A responsive temporary-inbox client featuring live updates via Server-Sent Events, XSS-safe email HTML rendering with DOMPurify, and locally saved inboxes.
+
+**Stack:** HTML · CSS · JavaScript · SSE · DOMPurify
+
+[Live demo](https://fleemail.netlify.app) · [Repository](https://github.com/shah-hadi/fleemail-web)
 
 </td>
 </tr>
