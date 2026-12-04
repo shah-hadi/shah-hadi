@@ -66,18 +66,7 @@ An advanced Discord operations platform with an interactive server-configuration
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### Fleemail Web
-
-A responsive temporary-inbox client with live message updates, saved inboxes, mobile navigation, and sanitized HTML email rendering.
-
-**Stack:** JavaScript · SSE · DOMPurify · Netlify
-
-[Live demo](https://fleemail.netlify.app) · [Repository](https://github.com/shah-hadi/fleemail-web)
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### Rectrict
 
